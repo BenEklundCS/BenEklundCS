@@ -10,7 +10,7 @@ I build software across full-stack development, backend systems, developer tooli
 
 ## Featured Projects
 
-### [Minecraft](https://github.com/BenEklundCS/Minecraft)
+### [VoxelSandbox](https://github.com/BenEklundCS/VoxelSandbox)
 `Java 21` `LWJGL` `OpenGL` `Networking`
 
 A Minecraft-inspired voxel game built from scratch in Java with LWJGL and OpenGL. Includes procedural chunk generation and streaming, persistence, custom rendering and shaders, player physics and collision, and an authoritative client/server architecture.
